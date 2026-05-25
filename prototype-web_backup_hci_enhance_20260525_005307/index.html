@@ -1,0 +1,397 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gentle Friction</title>
+    <link rel="stylesheet" href="./style.css?v=ios-home-1" />
+  </head>
+  <body>
+    <main class="stage">
+      <section class="phone-shell" aria-label="Gentle Friction prototype">
+        <div class="phone-body">
+          <div class="dynamic-island" aria-hidden="true"></div>
+
+          <div class="screen">
+            <div class="status-bar">
+              <span class="status-time" id="statusTime">00:48</span>
+              <div class="status-icons" aria-hidden="true">
+                <span class="signal"></span>
+                <span class="wifi"></span>
+                <span class="battery"></span>
+              </div>
+            </div>
+
+            <section class="view view-home is-active" data-view="home">
+              <div class="wallpaper wallpaper-a"></div>
+              <div class="wallpaper wallpaper-b"></div>
+              <div class="wallpaper wallpaper-c"></div>
+
+              <div class="home-hero">
+                <p>Thursday</p>
+                <strong>22 May</strong>
+              </div>
+
+              <div class="home-grid home-grid-minimal">
+                <button class="home-app home-app-large clickable" data-open-app="gentle" type="button">
+                  <span class="home-icon home-icon-large icon-gentle-home">
+                    <img class="app-icon-image logo-image-tight" src="../Logo.png" alt="" />
+                  </span>
+                  <p>Gentle Friction</p>
+                </button>
+
+                <button class="home-app home-app-large clickable" data-open-app="pulse" type="button">
+                  <span class="home-icon home-icon-large icon-pulse-home">
+                    <img class="app-icon-image" src="../TikTok.png" alt="" />
+                  </span>
+                  <p>TikTok</p>
+                </button>
+              </div>
+
+              <div class="home-search">Search</div>
+
+              <div class="dock">
+                <div class="dock-pill">
+                  <span class="dock-app phone"></span>
+                  <span class="dock-app safari"></span>
+                  <span class="dock-app message"></span>
+                  <span class="dock-app settings"></span>
+                </div>
+              </div>
+            </section>
+
+            <section class="view view-gentle" data-view="gentle">
+              <header class="gentle-header">
+                <button class="chrome-back" data-go-home type="button" aria-label="Back to home">‹</button>
+                <div class="header-emblem">
+                  <img class="logo-image-tight" src="../Logo.png" alt="" />
+                </div>
+              </header>
+
+              <div class="app-scroll">
+                <section class="gf-page is-active" data-gf-view="overview">
+                  <section class="brand-stage">
+                    <div class="brand-stage-glow"></div>
+                    <div class="brand-aura brand-aura-large"></div>
+                    <div class="brand-aura brand-aura-small"></div>
+                    <div class="brand-visual">
+                      <div class="brand-sun"></div>
+                      <img class="brand-hero-image logo-image-tight" src="../Logo.png" alt="Gentle Friction logo" />
+                    </div>
+                    <h2 class="brand-title">Gentle Friction</h2>
+                    <p class="brand-subtitle">A self-regulation layer for short-video overuse</p>
+                    <section class="focus-summary" aria-label="Active protection summary">
+                      <div>
+                        <span>Protected app</span>
+                        <strong>TikTok</strong>
+                      </div>
+                      <div>
+                        <span>Current goal</span>
+                        <strong>Study break</strong>
+                      </div>
+                    </section>
+
+                    <section class="stage-flow" aria-label="Intervention flow">
+                      <article>
+                        <span>1</span>
+                        <strong>Awareness</strong>
+                        <p>Bring time back into view.</p>
+                      </article>
+                      <article>
+                        <span>2</span>
+                        <strong>Soft friction</strong>
+                        <p>Reduce visual reward gently.</p>
+                      </article>
+                      <article>
+                        <span>3</span>
+                        <strong>Choice gate</strong>
+                        <p>Ask for an intentional decision.</p>
+                      </article>
+                    </section>
+
+                    <button class="life-card" data-gf-page-target="insights" type="button">
+                      <span class="life-card-icon">
+                        <img class="logo-image-tight" src="../Logo.png" alt="" />
+                      </span>
+                      <span class="life-card-divider" aria-hidden="true"></span>
+                      <span class="life-card-copy">
+                        <strong>23 <span>pauses</span></strong>
+                        <small>back to study</small>
+                      </span>
+                      <span class="life-card-arrow" aria-hidden="true">›</span>
+                    </button>
+                  </section>
+                </section>
+
+                <section class="gf-page" data-gf-view="settings">
+                  <section class="surface-card">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Connected app</p>
+                        <h3>Active protection</h3>
+                      </div>
+                    </div>
+
+                    <button class="app-choice is-selected" data-target-app="pulse" type="button">
+                      <div class="choice-leading">
+                        <span class="mini-icon icon-pulse small">
+                          <img class="mini-icon-image" src="../TikTok.png" alt="" />
+                        </span>
+                        <div>
+                          <strong>TikTok</strong>
+                          <p>Short video</p>
+                        </div>
+                      </div>
+                      <span class="toggle-indicator" aria-hidden="true"></span>
+                    </button>
+                  </section>
+
+                  <section class="surface-card">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Timing</p>
+                        <h3>Adaptive stages</h3>
+                      </div>
+                      <span class="mini-badge">Recommended</span>
+                    </div>
+
+                    <div class="slider-group">
+                      <label class="slider-card" for="stage2Slider">
+                        <div class="slider-head">
+                          <div>
+                            <strong>Stage 2</strong>
+                            <p>Awareness prompt</p>
+                          </div>
+                          <span class="slider-value" id="stage2Value">5 min</span>
+                        </div>
+                        <input id="stage2Slider" class="threshold-slider" type="range" min="5" max="30" step="5" data-slider-stage="2" value="5" />
+                        <div class="slider-scale">
+                          <span>5 min</span>
+                          <span>30 min</span>
+                        </div>
+                      </label>
+
+                      <label class="slider-card" for="stage3Slider">
+                        <div class="slider-head">
+                          <div>
+                            <strong>Stage 3</strong>
+                            <p>Soft friction</p>
+                          </div>
+                          <span class="slider-value" id="stage3Value">10 min</span>
+                        </div>
+                        <input id="stage3Slider" class="threshold-slider" type="range" min="10" max="60" step="5" data-slider-stage="3" value="10" />
+                        <div class="slider-scale">
+                          <span>10 min</span>
+                          <span>60 min</span>
+                        </div>
+                      </label>
+
+                      <label class="slider-card" for="stage4Slider">
+                        <div class="slider-head">
+                          <div>
+                            <strong>Stage 4</strong>
+                            <p>Choice gate</p>
+                          </div>
+                          <span class="slider-value" id="stage4Value">15 min</span>
+                        </div>
+                        <input id="stage4Slider" class="threshold-slider" type="range" min="15" max="90" step="5" data-slider-stage="4" value="15" />
+                        <div class="slider-scale">
+                          <span>15 min</span>
+                          <span>90 min</span>
+                        </div>
+                      </label>
+                    </div>
+                  </section>
+
+                  <section class="surface-card">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Effects</p>
+                        <h3>Friction effects</h3>
+                      </div>
+                      <span class="mini-badge" id="effectsCount">3</span>
+                    </div>
+
+                    <div class="effect-grid">
+                      <button class="effect-card is-selected" data-effect="blur" type="button">
+                        <span class="effect-check" aria-hidden="true"></span>
+                        <strong>Blur</strong>
+                        <p>Reduce visual clarity</p>
+                      </button>
+
+                      <button class="effect-card is-selected" data-effect="fade" type="button">
+                        <span class="effect-check" aria-hidden="true"></span>
+                        <strong>Fade</strong>
+                        <p>Lower visual reward</p>
+                      </button>
+
+                      <button class="effect-card is-selected" data-effect="tint" type="button">
+                        <span class="effect-check" aria-hidden="true"></span>
+                        <strong>Tint</strong>
+                        <p>Add a calm overlay</p>
+                      </button>
+                    </div>
+                  </section>
+
+                  <section class="surface-card preview-card">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Soft friction preview</p>
+                        <h3>Stage 3 preview</h3>
+                      </div>
+                      <span class="mini-badge" id="previewStageValue">62%</span>
+                    </div>
+
+                    <div class="preview-frame" id="previewFrame">
+                      <video
+                        id="previewVideo"
+                        src="../video/v0200fg10000d6he63nog65qc0cab430.MP4"
+                        muted
+                        loop
+                        playsinline
+                        preload="metadata"
+                      ></video>
+                      <div class="preview-overlay"></div>
+                      <div class="preview-tint"></div>
+                      <div class="preview-caption">
+                        <p>@pulse.moment</p>
+                        <span>Gentle Friction gradually reduces the pull of the feed.</span>
+                      </div>
+                    </div>
+                  </section>
+                </section>
+
+                <section class="gf-page" data-gf-view="insights">
+                  <section class="surface-card insight-hero">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Insights</p>
+                        <h3>Weekly impact</h3>
+                      </div>
+                      <span class="mini-badge">Live</span>
+                    </div>
+                    <div class="insight-grid">
+                      <article class="insight-card">
+                        <span>Successful exits</span>
+                        <strong>18 times</strong>
+                      </article>
+                      <article class="insight-card">
+                        <span>Average recovery</span>
+                        <strong>7m</strong>
+                      </article>
+                      <article class="insight-card">
+                        <span>Stage 4 exit rate</span>
+                        <strong>61%</strong>
+                      </article>
+                    </div>
+                  </section>
+
+                  <section class="surface-card chart-card">
+                    <div class="section-head">
+                      <div>
+                        <p class="overline">Protected time</p>
+                        <h3>Past 7 days</h3>
+                      </div>
+                    </div>
+                    <div class="chart-bars">
+                      <span style="--bar: 54%"></span>
+                      <span style="--bar: 62%"></span>
+                      <span style="--bar: 48%"></span>
+                      <span style="--bar: 74%"></span>
+                      <span style="--bar: 70%"></span>
+                      <span style="--bar: 81%"></span>
+                      <span style="--bar: 66%"></span>
+                    </div>
+                  </section>
+
+                  <section class="surface-card compact">
+                    <div class="stack-list">
+                      <div class="stack-row"><span>Best combination</span><strong>Stage 4 + Blur</strong></div>
+                      <div class="stack-row"><span>Peak time</span><strong>22:10</strong></div>
+                      <div class="stack-row"><span>Primary app</span><strong>TikTok</strong></div>
+                    </div>
+                  </section>
+                </section>
+              </div>
+
+              <nav class="tabbar" role="tablist" aria-label="gentle friction pages">
+                <button class="tabbar-item is-active" data-gf-page="overview" type="button">
+                  <span class="tabbar-icon icon-home"></span>
+                  <span>Home</span>
+                </button>
+                <button class="tabbar-item" data-gf-page="settings" type="button">
+                  <span class="tabbar-icon icon-settings"></span>
+                  <span>Settings</span>
+                </button>
+                <button class="tabbar-item" data-gf-page="insights" type="button">
+                  <span class="tabbar-icon icon-stats"></span>
+                  <span>Stats</span>
+                </button>
+              </nav>
+            </section>
+
+            <section class="view view-pulse" data-view="pulse">
+              <div class="feed-viewport" id="feedViewport">
+                <div class="feed-track" id="feedTrack"></div>
+              </div>
+
+              <div class="tint-overlay"></div>
+
+              <header class="feed-topbar">
+                <button class="feed-pill" data-go-home type="button">Home</button>
+                <div class="feed-tabs">
+                  <span>Following</span>
+                  <strong>For You</strong>
+                </div>
+                <button class="feed-pill subtle demo-only" id="nextStageButton" type="button">Advance</button>
+              </header>
+
+              <section class="reminder-card hidden" id="reminderCard">
+                <div class="sheet-handle"></div>
+                <h3>Gentle Friction</h3>
+                <p id="reminderText">You are still watching.</p>
+              </section>
+
+              <div class="feed-ui">
+                <div class="feed-meta-stack">
+                  <div class="floating-stack">
+                    <span class="floating-pill" id="stagePill">Gentle Friction active</span>
+                    <span class="floating-pill demo-only" id="demoTimer">00:00</span>
+                  </div>
+                </div>
+
+                <div class="side-actions" aria-hidden="true">
+                  <span class="side-action">2.4k</span>
+                  <span class="side-action">318</span>
+                  <span class="side-action">Share</span>
+                </div>
+              </div>
+
+              <section class="interrupt-overlay hidden" id="interventionSheet">
+                <div class="interrupt-panel">
+                  <p class="interrupt-kicker">Stage 4</p>
+                  <h3 id="interventionTitle">Pause now or keep watching?</h3>
+                  <p id="interventionText">Hold to continue. Release to protect your plan.</p>
+                  <div class="selected-effects" id="selectedEffects"></div>
+                  <button class="primary-button" id="continueButton" type="button">
+                    Hold to keep watching
+                  </button>
+                  <div class="hold-meter">
+                    <span id="holdProgress"></span>
+                  </div>
+                  <button class="secondary-button" id="returnHomeButton" type="button">
+                    Exit TikTok
+                  </button>
+                </div>
+              </section>
+            </section>
+
+            <div class="home-indicator" aria-hidden="true"></div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="./script.js?v=ios-home-1"></script>
+  </body>
+</html>
