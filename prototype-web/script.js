@@ -229,6 +229,10 @@ function formatClock(date) {
 }
 
 function updateStatusTime() {
+  if (!statusTime) {
+    return;
+  }
+
   const now = new Date();
   statusTime.textContent = formatClock(now);
 }

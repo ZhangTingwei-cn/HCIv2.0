@@ -10,24 +10,13 @@
     <title>Gentle Friction</title>
     <link rel="manifest" href="../manifest.webmanifest" />
     <link rel="apple-touch-icon" href="../Logo.png" />
-    <link rel="stylesheet" href="./style.css?v=ux-fix-10" />
+    <link rel="stylesheet" href="./style.css?v=ux-fix-13" />
   </head>
   <body>
     <main class="stage">
       <section class="phone-shell" aria-label="Gentle Friction prototype">
         <div class="phone-body">
-          <div class="dynamic-island" aria-hidden="true"></div>
-
           <div class="screen">
-            <div class="status-bar">
-              <span class="status-time" id="statusTime">00:48</span>
-              <div class="status-icons" aria-hidden="true">
-                <span class="signal"></span>
-                <span class="wifi"></span>
-                <span class="battery"></span>
-              </div>
-            </div>
-
             <section class="view view-home is-active" data-view="home">
               <div class="wallpaper wallpaper-a"></div>
               <div class="wallpaper wallpaper-b"></div>
@@ -556,7 +545,10 @@
                   <span>Following</span>
                   <strong>For You</strong>
                 </div>
-                <button class="feed-pill subtle demo-only" id="nextStageButton" type="button">Advance</button>
+                <div class="feed-topbar-actions">
+                  <span class="feed-pill" id="stagePill">Protection on</span>
+                  <button class="feed-pill subtle demo-only" id="nextStageButton" type="button">Advance</button>
+                </div>
               </header>
 
               <section class="reminder-card hidden" id="reminderCard">
@@ -568,7 +560,6 @@
               <div class="feed-ui">
                 <div class="feed-meta-stack">
                   <div class="floating-stack">
-                    <span class="floating-pill" id="stagePill">Protection on</span>
                     <span class="floating-pill demo-only" id="demoTimer">00:00</span>
                   </div>
                   <p class="stage-message hidden" id="stageMessage">Monitoring quietly.</p>
@@ -609,6 +600,6 @@
       </section>
     </main>
 
-    <script src="./script.js?v=ux-fix-10"></script>
+    <script src="./script.js?v=ux-fix-13"></script>
   </body>
 </html>
